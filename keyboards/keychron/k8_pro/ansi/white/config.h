@@ -42,3 +42,7 @@
 #    define CKLED2001_CURRENT_TUNE  { 0x60, 0x60, 0x60, 0x60, 0x60, 0x60, 0x60, 0x60, 0x60, 0x60, 0x60, 0x60 }
 
 #endif
+
+#define USB_POLLING_INTERVAL_MS 10
+// #define NO_USB_STARTUP_CHECK
+// #define USB_SUSPEND_WAKEUP_DELAY 0
